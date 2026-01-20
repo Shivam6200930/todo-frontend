@@ -1,0 +1,177 @@
+/* Reset & Fonts */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Main container */
+.container {
+    background: #ffffff;
+    width: 420px;
+    padding: 30px;
+    border-radius: 18px;
+    box-shadow: 0 25px 50px rgba(0, 0, 0, 0.25);
+    animation: fadeIn 0.8s ease;
+}
+
+.container h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+    font-weight: 600;
+}
+
+/* Input box */
+.input-box {
+    display: flex;
+    margin-bottom: 25px;
+}
+.input-box input {
+    flex: 1;
+    padding: 12px 14px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+    outline: none;
+    font-size: 14px;
+    transition: border-color 0.3s;
+}
+
+.input-box input:focus {
+    border-color: #667eea;
+}
+
+.input-box button {
+    padding: 12px 16px;
+    margin-left: 8px;
+    border-radius: 10px;
+    border: none;
+    background: #667eea;
+    color: #fff;
+    font-weight: 500;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.input-box button:hover {
+    background: #5a67d8;
+}
+
+/* Todo list */
+ul {
+    list-style: none;
+}
+
+ul li {
+    background: #f4f6fb;
+    padding: 12px 15px;
+    border-radius: 10px;
+    margin-bottom: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    animation: slideUp 0.4s ease;
+    transition: transform 0.2s;
+}
+
+ul li:hover {
+    transform: translateY(-2px);
+}
+
+/* Todo text */
+ul li span {
+    font-size: 14px;
+    color: #333;
+}
+
+/* Strike-through completed tasks */
+ul li span[style*="line-through"] {
+    color: #999;
+}
+
+/* Buttons inside list */
+ul li div button {
+    border: none;
+    padding: 6px 10px;
+    border-radius: 8px;
+    font-size: 12px;
+    cursor: pointer;
+    margin-left: 6px;
+    transition: 0.3s;
+}
+
+/* Done button */
+ul li div button.done {
+    background: #2ecc71;
+    color: #fff;
+}
+
+ul li div button.done:hover {
+    background: #27ae60;
+}
+
+/* Delete button */
+ul li div button.delete {
+    background: #ff4d4f;
+    color: #fff;
+}
+
+ul li div button.delete:hover {
+    background: #e63946;
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from { opacity: 0; transform: scale(0.95); }
+    to { opacity: 1; transform: scale(1); }
+}
+
+@keyframes slideUp {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Responsive */
+@media (max-width: 500px) {
+    .container {
+        width: 90%;
+        padding: 20px;
+    }
+
+    .input-box button {
+        padding: 12px 12px;
+    }
+}
+.pagination {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+  gap: 8px;
+}
+
+.pagination button {
+  padding: 6px 10px;
+  border-radius: 6px;
+  border: none;
+  background: #667eea;
+  color: #fff;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.pagination button:hover {
+  background: #5a67d8;
+}
+
+.pagination button.active {
+  background: #2ecc71;
+}
